@@ -1,0 +1,62 @@
+{
+  "files": [
+    {
+      "file": "scripts/check_dataset.py",
+      "sha256": "c72207454b73897652ed6b3ecf69408abf9f1060e805db33a2e65d514d2c91be"
+    },
+    {
+      "file": "scripts/plan_location_split.py",
+      "sha256": "378618328e5fac9b4b62905d70c2f4cfc2c4c2e2d2641b65b0c5185903daa42d"
+    },
+    {
+      "file": "scripts/build_final_dataset.py",
+      "sha256": "5c78c2296e2a24a08a3d90b2cfa924f948f5c84303e7bbe16a85fa671fead468"
+    },
+    {
+      "file": "scripts/generate_dataset_statistics.py",
+      "sha256": "011c0a62dac1373a6da17a39798675d618d6de28835f67b9d29792fe6d4832fe"
+    },
+    {
+      "file": "scripts/prepare_data_ablations.py",
+      "sha256": "cae139b21517c92b0bb1f90cb752dd5f394f3af3280bc9dce84bd332c3afc951"
+    },
+    {
+      "file": "scripts/make_contact_sheets.py",
+      "sha256": "0fe9c33eca5285225f46c19feeeaa5c2bbddf9d423d327693729cb4cc0eb7aca"
+    },
+    {
+      "file": "docs/labeling_guide.md",
+      "sha256": "b4c64b62c97a9e5b301c2ded9889bbe1437bd1ac830442f3cc5d68ffc6635a4c"
+    },
+    {
+      "file": "docs/photo_collection_instructions.md",
+      "sha256": "c3c478decda89f7a8840d7a34f1d9b43a53102a70933728a409ca630dcfdcf33"
+    },
+    {
+      "file": "docs/collection_tracker.csv",
+      "sha256": "fdbf346973f51f4b96533bf467966ee308b4d81309a8e15b9ef0698982626fe6"
+    },
+    {
+      "file": "docs/data_lead_handoff.md",
+      "sha256": "01056cb33901b4d4bbd001ab44640b192ec356d5b669b59544ec482c783a1523"
+    },
+    {
+      "file": "docs/data_lead_remaining_tasks.md",
+      "sha256": "fb62fb876f562783cc137c0557925ceee3c2361eed57ca2cb947380283d16c6f"
+    },
+    {
+      "file": "docs/report/data_lead_sections.md",
+      "sha256": "f91744aa3839171908eb95302ec16066a174aa073aa82b0dfa9342f3f0d98987"
+    },
+    {
+      "file": "docs/presentation/data_lead_slides.md",
+      "sha256": "fff7509d5cb684a04ca2ed23cdc62b4ac1c6bb2248f8914477ef32a02231ec85"
+    },
+    {
+      "file": "results/data_lead_audit/shreya_import_audit.json",
+      "sha256": "23caeed4630a2000aa852335cf238d9a71b86bdd5e2f900112f912c47afd0192"
+    }
+  ],
+  "missing_optional_files": [],
+  "note": "Prepared for review; not yet committed or pushed."
+}

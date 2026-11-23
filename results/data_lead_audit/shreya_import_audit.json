@@ -1,0 +1,16 @@
+{
+  "dataset": "Shreya external reference",
+  "source_zip": "Scooters_250_Orientation_Corrected_EXTERNAL_REFERENCE (1).zip",
+  "sha256": "b811f780c0e808125015a39ae9c91eda3cacf21e254339d37e4d389a8cd1ada8",
+  "images": 250,
+  "label_files": 250,
+  "upright_boxes": 317,
+  "fallen_boxes": 12,
+  "total_boxes": 329,
+  "exact_duplicates": 0,
+  "format_errors": 0,
+  "technical_validation": "PASS",
+  "final_dataset_approval": "PENDING",
+  "reason": "External source; campus-photo eligibility, location provenance, privacy and visual annotation accuracy require further review.",
+  "reviewed_at": "2026-11-22T23:00:48.244576"
+}
