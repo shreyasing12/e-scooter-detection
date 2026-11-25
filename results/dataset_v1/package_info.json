@@ -1,0 +1,21 @@
+{
+  "filename": "CS4391_E_Scooter_Dataset_Provisional_v1_Rev2.zip",
+  "sha256": "5170b8f2002d7e5f76517524f8cc0b8acff348808b62f8b79e27e46d72d588c3",
+  "size_bytes": 62823958,
+  "release_status": "provisional",
+  "technical_validation": "PASS",
+  "runtime_validation": "PASS",
+  "redistribution_approved": false,
+  "reproducibility_validation": "PASS",
+  "portable_setup_required": true,
+  "model_training_performed": false,
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "archive_entries": 2237,
+  "previous_package": {
+    "filename": "CS4391_E_Scooter_Dataset_Provisional_v1.zip",
+    "sha256": "478c471048dbf97ebba85878bb9d9750d8d5e8d6bd3078bc17173cb73be14f97",
+    "size_bytes": 62821984,
+    "preserved": true
+  }
+}

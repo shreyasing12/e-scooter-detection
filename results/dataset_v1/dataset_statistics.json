@@ -1,0 +1,37 @@
+{
+  "dataset_version": "provisional_v1",
+  "release_status": "provisional",
+  "total_images": 1107,
+  "total_labels": 1107,
+  "total_upright_boxes": 1143,
+  "total_fallen_boxes": 40,
+  "splits": {
+    "train": {
+      "images": 775,
+      "labels": 775,
+      "upright_boxes": 797,
+      "fallen_boxes": 28,
+      "fallen_images": 26
+    },
+    "valid": {
+      "images": 166,
+      "labels": 166,
+      "upright_boxes": 168,
+      "fallen_boxes": 6,
+      "fallen_images": 4
+    },
+    "test": {
+      "images": 166,
+      "labels": 166,
+      "upright_boxes": 178,
+      "fallen_boxes": 6,
+      "fallen_images": 6
+    }
+  },
+  "geographic_locations_verified": false,
+  "source_permissions_fully_verified": false,
+  "source_2_additional_augmentations_reported": false,
+  "source_2_publisher_augmentations_verified": false,
+  "course_permission_confirmed": false,
+  "runtime_validation": "PASS"
+}

@@ -1,34 +1,68 @@
-# Remaining Data Lead Tasks
+# Data Lead Progress and Remaining Tasks
 
-## Data and labeling
-- [ ] Confirm which images have usable source permissions.
-- [ ] Complete missing real annotations with the team.
-- [ ] Verify scooter_upright and scooter_fallen class assignments.
-- [ ] Record location/scene groups for eligible images.
-- [ ] Run the independent 10% annotation cross-check.
-- [ ] Resolve annotation disagreements.
-- [ ] Approve verified images.
+Dataset: provisional v1, package revision 2.
 
-## Final dataset
-- [ ] Build the actual location-based 70/15/15 split.
-- [ ] Check that no location crosses split boundaries.
-- [ ] Freeze the test set and notify the team.
-- [ ] Generate real dataset statistics by split, class, and lighting.
-- [ ] Supply the final data.yaml and dataset to the training lead.
+## Completed preparation
 
-## Experiments and analysis
-- [ ] Confirm model settings with Twisha.
-- [ ] Train the 25%, 50%, and 100% data-fraction runs.
-- [ ] Record validation results and run identifiers.
+- [x] Prepare two-class labeling guide.
+- [x] Prepare collection instructions and tracker.
+- [x] Prepare private labeling project.
+- [x] Complete pretrained YOLO inference smoke test.
+- [x] Test initial pipeline with synthetic data.
+- [x] Audit received external-source datasets.
+- [x] Record original source attribution.
+- [x] Review candidate images and annotations.
+- [x] Assign project-specific orientation classes.
+- [x] Correct bounding boxes where necessary.
+- [x] Exclude unsuitable and ambiguous images.
+- [x] Screen exact duplicates and potential related images.
+- [x] Prepare provisional 70/15/15 partitions.
+- [x] Freeze provisional split and subset manifests.
+- [x] Generate actual split and class statistics.
+- [x] Prepare nested 25%, 50% and 100% training subsets.
+- [x] Validate dataset structure and annotation integrity.
+- [x] Verify Ultralytics dataset compatibility.
+- [x] Prepare portable dataset archive.
+- [x] Establish trusted dataset integrity reference.
+- [x] Harden setup, validation and ablation scripts.
+- [x] Complete integrated regression testing.
+- [x] Prepare current report sections.
+- [x] Prepare current presentation content.
+- [x] Prepare five dataset figures in PNG and PDF formats.
+
+## Outstanding dataset requirements
+
+- [ ] Confirm course approval for external-source images.
+- [ ] Resolve outstanding source permissions and image rights.
+- [ ] Complete independent annotation cross-checking.
+- [ ] Resolve any independent annotation disagreements.
+- [ ] Establish appropriate privacy screening.
+- [ ] Resolve or obtain approval for geographic and lighting limitations.
+- [ ] Resolve or obtain approval for missing negative-only examples.
+- [ ] Obtain final release approval.
+
+The provisional split uses known related-image groups.
+It is not a verified geographic location-based split.
+
+## Handoff and experiments
+
+- [ ] Complete final repository audit and GitHub handoff.
+- [ ] Coordinate authorized dataset access with the team.
+- [ ] Confirm training configuration with the training lead.
+- [ ] Train the 25%, 50% and 100% data-fraction experiments.
+- [ ] Record actual run identifiers and validation metrics.
 - [ ] Verify run-log values against actual results.csv files.
-- [ ] Count failure cases with Sanvi.
+- [ ] Coordinate model-dependent failure analysis.
+- [ ] Count failure cases by category.
+- [ ] Complete independent teammate reproducibility check.
 
-## Report and presentation
-- [x] Prepare introduction draft.
-- [x] Prepare dataset and labeling methodology drafts.
-- [x] Prepare Data Lead slide-content drafts.
-- [ ] Replace pending values with verified real results.
-- [ ] Add approved figures and dataset tables.
-- [ ] Send report sections to Twisha for review.
-- [ ] Review Sanvi's assigned sections.
-- [ ] Integrate slides into the team presentation.
+## Report and presentation integration
+
+- [ ] Incorporate actual experiment results when available.
+- [ ] Obtain teammate review of Data Lead report sections.
+- [ ] Review assigned demo and failure-analysis sections.
+- [ ] Integrate figures and slides into the team submission.
+- [ ] Complete team presentation rehearsal and final review.
+
+No model training or performance results are claimed
+by the completed dataset preparation work.

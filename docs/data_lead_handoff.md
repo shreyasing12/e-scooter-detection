@@ -1,3 +1,7 @@
+> **Historical document.** This file records the earlier campus-collection plan or draft. It is preserved for project history and does not describe the current provisional dataset.
+>
+> Current documentation: [README_DATA_LEAD.md](../README_DATA_LEAD.md).
+
 # CS 4391 E-Scooter Detection
 ## Data Lead Handoff - November 13
 
