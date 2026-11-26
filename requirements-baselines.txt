@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics
+torchmetrics
+pycocotools
+numpy
+pandas
+Pillow
+PyYAML
+tqdm
