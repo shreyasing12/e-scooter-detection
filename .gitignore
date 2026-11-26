@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CS4391 E-Scooter Detection Project
+
+# Datasets
+*.zip
+datasets/
+provisional_dataset_v1/
+raw/
+labeled/
+splits/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.ckpt
+checkpoints/
+
+# Generated outputs
+runs/**/predictions/
+runs/**/weights/
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# OS files
+.DS_Store
+Thumbs.db
