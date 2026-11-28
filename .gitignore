@@ -251,3 +251,7 @@ runs/**/weights/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local benchmarking folders
+data/
+weights/
