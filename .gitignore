@@ -222,19 +222,40 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# E-scooter project data protection
-# Keep datasets, annotations and training artifacts local.
-/data/
-/datasets/
-/runs/
-/weights/
-/checkpoints/
-/outputs/
+# CS4391 E-Scooter Detection Project
+
+# Datasets
 *.zip
+datasets/
+provisional_dataset_v1/
+raw/
+labeled/
+splits/
+
+# Model weights
 *.pt
 *.pth
-*.ckpt
 *.onnx
+*.ckpt
+checkpoints/
+
+# Generated outputs
+runs/**/predictions/
+runs/**/weights/
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Additional dataset and artifact protection
+/data/
+/weights/
+/outputs/
 *.safetensors
 *.engine
-.DS_Store

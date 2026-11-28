@@ -1,0 +1,12 @@
+{
+  "images_screened": 214,
+  "provisional_candidates": 98,
+  "requires_targeted_review": 62,
+  "held_apparent_composites": 47,
+  "rejected_duplicates": 1,
+  "held_source_rights": 6,
+  "full_resolution_review_completed": false,
+  "annotation_corrections_completed": false,
+  "approved_for_merge": false,
+  "merged_into_frozen_dataset": false
+}

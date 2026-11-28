@@ -1,0 +1,4 @@
+run_name,model,imgsz,data_fraction,epochs,batch,seed,train_images,val_map50,val_map50_95,weights_path,results_csv_path,status,FPS,evaluation_split,dataset_version,package_revision
+yolo26n_640_d25,YOLO26n,640,25,100,16,42,194,0.5380151465158254,0.3557750776488152,runs/yolo26n_640_d25/weights/best.pt,runs/yolo26n_640_d25/results.csv,completed,,valid,provisional_v1,2
+yolo26n_640_d50,YOLO26n,640,50,100,16,42,388,0.566663158013123,0.44314700106186233,runs/yolo26n_640_d50/weights/best.pt,runs/yolo26n_640_d50/results.csv,completed,,valid,provisional_v1,2
+yolo26n_640_d100,YOLO26n,640,100,100,16,42,775,0.5693433082343842,0.4811042970271819,runs/yolo26n_640_d100/weights/best.pt,runs/yolo26n_640_d100/results.csv,completed,,valid,provisional_v1,2

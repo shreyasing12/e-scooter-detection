@@ -1,0 +1,38 @@
+[
+  {
+    "data_fraction": 25,
+    "archive": "CS4391_Data_Fraction_25.zip",
+    "archive_sha256": "9820e370b438397285cde914c8b137ca889529356172886efea56110892a04bb",
+    "epochs": 100,
+    "preserved_files": [
+      "args.yaml",
+      "results.csv",
+      "experiment_summary.json",
+      "experiment_config.json"
+    ]
+  },
+  {
+    "data_fraction": 50,
+    "archive": "CS4391_Data_Fraction_50.zip",
+    "archive_sha256": "ea9bfcff1f6441c029ac2b3e42485ce56b112c73307fa712e06c328b96d0831c",
+    "epochs": 100,
+    "preserved_files": [
+      "args.yaml",
+      "results.csv",
+      "experiment_summary.json",
+      "experiment_config.json"
+    ]
+  },
+  {
+    "data_fraction": 100,
+    "archive": "CS4391_Data_Fraction_100.zip",
+    "archive_sha256": "cd7addb31e89eb5c1e705ad3e27b207259059d3116700b163a044d8cd45f4459",
+    "epochs": 100,
+    "preserved_files": [
+      "args.yaml",
+      "results.csv",
+      "experiment_summary.json",
+      "experiment_config.json"
+    ]
+  }
+]

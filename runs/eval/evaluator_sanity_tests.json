@@ -1,0 +1,37 @@
+[
+    {
+        "test": "Perfect predictions",
+        "expected": 1.0,
+        "actual_map_50": 1.0,
+        "actual_map_50_95": 1.0,
+        "status": "PASS"
+    },
+    {
+        "test": "Incorrect bounding boxes",
+        "expected": 0.0,
+        "actual_map_50": 0.0,
+        "actual_map_50_95": 0.0,
+        "status": "PASS"
+    },
+    {
+        "test": "Incorrect classifications",
+        "expected": 0.0,
+        "actual_map_50": 0.0,
+        "actual_map_50_95": 0.0,
+        "status": "PASS"
+    },
+    {
+        "test": "Empty predictions",
+        "expected": 0.0,
+        "actual_map_50": 0.0,
+        "actual_map_50_95": 0.0,
+        "status": "PASS"
+    },
+    {
+        "test": "Partial detection",
+        "expected": 0.5,
+        "actual_map_50": 0.5,
+        "actual_map_50_95": 0.5,
+        "status": "PASS"
+    }
+]
