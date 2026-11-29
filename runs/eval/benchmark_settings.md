@@ -69,4 +69,4 @@ Full data: `benchmark_results.csv` (merged from `benchmark_laptop.csv` and `benc
 - Laptop and Colab numbers are separate comparisons. Do not compare them directly.
 - The Colab T4 is a shared GPU, so small run-to-run variation is expected.
 - The fine-tuned YOLO rows will be added when the weights are available.
-- Pending confirmation from the Data Lead: the YOLO evaluator also used conf=0.001.
+- Confirmed by the Data Lead: the YOLO evaluator used conf=0.001, matching these benchmarks.
