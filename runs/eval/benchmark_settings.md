@@ -1,38 +1,3 @@
-# Benchmark Settings
-
-## Models
-- Pretrained YOLO: yolo26n.pt
-- Faster R-CNN: ResNet50 FPN, built with build_model(pretrained=False) from baselines/faster_rcnn.py, weights best.pth (3 classes)
-- Fine-tuned YOLO: <add when Twisha's weights arrive>
-
-## Common settings
-- Input size: 640 (both models)
-- Batch size: 1
-- Precision: FP32
-- Confidence threshold: 0.001 (matches Faster R-CNN's box_score_thresh)
-- Timing boundary: preprocessed tensor in -> final detections out (includes NMS). Image loading is not timed.
-- Images: real validation images from data/provisional_dataset_v1/valid/images, cycled
-- GPU timing uses torch.cuda.synchronize() before and after each run
-
-## Run counts
-- YOLO: 20 warm-up, 100 timed
-- Faster R-CNN (laptop CPU): 5 warm-up, 30 timed
-- Faster R-CNN (Colab GPU): 20 warm-up, 100 timed
-
-## Hardware
-- Laptop: Intel(R) Core(TM) 7 150U, 10 core count, 16GB RAM, Windows, plugged in, Best performance mode
-- Colab: <GPU name from nvidia-smi>
-- PyTorch: 2.15.0 (+cpu on laptop)
-
-
-
-
-
-
-
-
-
-
 
 
 
