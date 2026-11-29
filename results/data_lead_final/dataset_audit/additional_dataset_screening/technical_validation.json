@@ -1,0 +1,15 @@
+{
+  "total_images": 214,
+  "class_0_boxes": 219,
+  "class_1_boxes": 155,
+  "total_boxes": 374,
+  "images_with_class_0": 98,
+  "images_with_class_1": 116,
+  "exact_duplicate_groups": [],
+  "technical_errors": [],
+  "technical_status": "PASS",
+  "class_mapping_confirmed": false,
+  "visual_review_completed": false,
+  "cross_dataset_screening_completed": false,
+  "approved_for_merge": false
+}

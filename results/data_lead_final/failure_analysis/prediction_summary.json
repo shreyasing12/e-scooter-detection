@@ -1,0 +1,22 @@
+{
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "model": "YOLO26n",
+  "data_fraction": 100,
+  "evaluation_split": "valid",
+  "validation_images": 166,
+  "confidence_threshold": 0.25,
+  "iou_parameter": 0.7,
+  "image_size": 640,
+  "weights_sha256": "8c8a3f07df8570148ea54488281f8532faa7d82ada6c4d24d73683e1117b3863",
+  "ground_truth_upright": 168,
+  "ground_truth_fallen": 6,
+  "predicted_upright": 186,
+  "predicted_fallen": 3,
+  "images_without_predictions": 2,
+  "prediction_generation_completed": true,
+  "failure_matching_completed": false,
+  "visual_failure_review_completed": false,
+  "reserved_test_evaluated": false,
+  "model_retrained": false
+}

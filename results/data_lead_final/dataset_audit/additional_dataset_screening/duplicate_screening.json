@@ -1,0 +1,19 @@
+{
+  "original_images": 1107,
+  "additional_images": 214,
+  "cross_dataset_comparisons": 236898,
+  "internal_comparisons": 22791,
+  "dhash_threshold": 6,
+  "flipped_images_checked": true,
+  "cross_exact_matches": 0,
+  "cross_near_matches": 1,
+  "internal_exact_matches": 0,
+  "internal_near_matches": 11,
+  "reserved_test_matches": 0,
+  "filename_collisions": 108,
+  "source_traceability_records": 214,
+  "screening_completed": true,
+  "geographic_leakage_verified": false,
+  "visual_review_completed": false,
+  "approved_for_merge": false
+}

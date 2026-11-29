@@ -1,3 +1,7 @@
+> **Historical document.** This file records the earlier campus-collection plan or draft. It is preserved for project history and does not describe the current provisional dataset.
+>
+> Current documentation: [data_lead_slides_v1.md](data_lead_slides_v1.md).
+
 # Data Lead Presentation Slides
 ## E-Scooter Detection
 

@@ -1,3 +1,7 @@
+> **Historical document.** This file records the earlier campus-collection plan or draft. It is preserved for project history and does not describe the current provisional dataset.
+>
+> Current documentation: [dataset_v1_handoff.md](dataset_v1_handoff.md).
+
 # E-Scooter Photo Collection Instructions
 
 ## Goal

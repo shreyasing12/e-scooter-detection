@@ -1,0 +1,13 @@
+{
+  "targeted_review_images": 62,
+  "provisional_candidates": 98,
+  "total_review_images": 160,
+  "excluded_or_held_images": 54,
+  "original_file_integrity": "PASS",
+  "preview_integrity": "PASS",
+  "full_resolution_review_completed": false,
+  "class_mapping_confirmed": false,
+  "annotations_corrected": false,
+  "source_permissions_confirmed": false,
+  "approved_for_merge": false
+}

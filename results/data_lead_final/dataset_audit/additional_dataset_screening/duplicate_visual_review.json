@@ -1,0 +1,15 @@
+{
+  "duplicate_pairs_reviewed": 12,
+  "duplicate_pairs_pending": 0,
+  "cross_dataset_duplicate_images_rejected": 1,
+  "apparent_composite_images_held": 16,
+  "apparent_composite_scene_groups": 4,
+  "cross_split_related_pairs": 2,
+  "total_images_rejected_or_held": 17,
+  "remaining_unheld_images": 197,
+  "additional_annotation_review_completed": false,
+  "synthetic_provenance_confirmed": false,
+  "source_permissions_confirmed": false,
+  "original_files_modified": false,
+  "approved_for_merge": false
+}

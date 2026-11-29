@@ -1,3 +1,7 @@
+> **Historical document.** This file records the earlier campus-collection plan or draft. It is preserved for project history and does not describe the current provisional dataset.
+>
+> Current documentation: [data_lead_sections_v1.md](data_lead_sections_v1.md).
+
 # Data Lead Report Sections
 ## Detecting Parked and Fallen E-Scooters on Campus
 

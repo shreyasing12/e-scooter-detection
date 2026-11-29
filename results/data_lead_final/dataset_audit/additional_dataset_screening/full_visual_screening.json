@@ -1,0 +1,25 @@
+{
+  "total_images": 214,
+  "contact_sheets_screened": 14,
+  "images_screened": 214,
+  "screening_counts": {
+    "provisional_visual_candidate": 98,
+    "requires_targeted_review": 62,
+    "hold_apparent_composite": 47,
+    "reject_duplicate": 1,
+    "hold_source_rights": 6
+  },
+  "apparent_composite_images": 47,
+  "duplicate_images_rejected": 1,
+  "commercial_watermark_images_held": 6,
+  "class_review_flags": 14,
+  "annotation_review_flags": 25,
+  "potential_related_groups": 11,
+  "contact_sheet_screening_completed": true,
+  "full_resolution_review_completed": false,
+  "annotation_corrections_completed": false,
+  "independent_annotation_review_completed": false,
+  "source_permissions_confirmed": false,
+  "approved_for_merge": false,
+  "dataset_merge_performed": false
+}

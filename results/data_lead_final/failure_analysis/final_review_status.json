@@ -1,0 +1,20 @@
+{
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "model": "YOLO26n",
+  "data_fraction": 100,
+  "evaluation_split": "valid",
+  "prediction_generation_completed": true,
+  "failure_matching_completed": true,
+  "visual_failure_review_completed": true,
+  "visual_review_records": 26,
+  "visual_failure_categories": {
+    "other": 14,
+    "occlusion": 5,
+    "partial": 5,
+    "night": 2
+  },
+  "historical_summary_files_preserved": true,
+  "reserved_test_evaluated": false,
+  "final_selected_model_test_review_completed": false
+}

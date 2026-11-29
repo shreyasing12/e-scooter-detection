@@ -1,0 +1,20 @@
+{
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "model": "YOLO26n",
+  "evaluation_split": "valid",
+  "evaluation_method": "Ultralytics best checkpoint validation",
+  "experiments_completed": 3,
+  "total_training_epochs": 300,
+  "map50_improvement_percentage_points": 3.132816171855879,
+  "map50_95_improvement_percentage_points": 12.532921937836667,
+  "fallen_ap_improvement_percentage_points": 8.250000000000002,
+  "highest_map50_fraction": 100,
+  "highest_map50_95_fraction": 100,
+  "highest_precision_fraction": 50,
+  "reserved_test_evaluated": false,
+  "fps_measured": false,
+  "independent_reproduction_completed": false,
+  "source_permissions_confirmed": false,
+  "additional_dataset_included": false
+}

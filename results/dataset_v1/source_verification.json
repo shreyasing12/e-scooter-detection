@@ -1,0 +1,29 @@
+{
+  "dataset_name": "Scooters",
+  "publisher": "Dataset",
+  "version": 1,
+  "source_url": "https://universe.roboflow.com/dataset-elrwz/scooters-5yqtk/dataset/1",
+  "received_images": 250,
+  "included_images": 176,
+  "included_splits": {
+    "train": 93,
+    "valid": 14,
+    "test": 69
+  },
+  "contributor_reported_preprocessing": {
+    "auto_orientation": true,
+    "resize": [
+      640,
+      640
+    ]
+  },
+  "additional_augmentations_reported": false,
+  "publisher_augmentations": null,
+  "publisher_license_independently_verified": false,
+  "source_page_independently_verified": false,
+  "geographic_locations_available": false,
+  "underlying_image_rights_independently_verified": false,
+  "course_permission_confirmed": false,
+  "annotations_reviewed_for_project": true,
+  "release_status": "provisional"
+}
