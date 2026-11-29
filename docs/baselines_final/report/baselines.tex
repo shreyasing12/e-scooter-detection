@@ -1,0 +1,395 @@
+
+\section{Baselines and Evaluation}
+\label{sec:baselines}
+
+\subsection{Baseline Models}
+
+To assess the effectiveness of task-specific fine-tuning
+for electric scooter detection and orientation
+classification, two baseline detectors were implemented:
+a pretrained YOLO26n detector without fine-tuning and a
+fine-tuned Faster R-CNN detector.
+
+\paragraph{Pretrained YOLO26n.}
+The first baseline uses YOLO26n initialized with
+COCO-pretrained weights without additional training.
+Since COCO does not contain dedicated electric scooter
+categories, bicycle and motorcycle predictions were
+mapped to the \texttt{scooter\_upright} class.
+No predictions were mapped to the
+\texttt{scooter\_fallen} class.
+
+This baseline establishes the performance of a
+general-purpose detector without task-specific
+adaptation.
+
+\paragraph{Faster R-CNN.}
+The second baseline employs Faster R-CNN
+\cite{ren2015faster} with a ResNet50 backbone
+and Feature Pyramid Network (FPN)
+\cite{lin2017fpn}.
+
+The model was initialized with COCO-pretrained
+weights, and its prediction head was replaced
+with a three-class head representing background,
+upright scooters, and fallen scooters.
+
+\subsection{Training Configuration}
+
+Faster R-CNN was fine-tuned using PyTorch and
+Torchvision on a Google Colab GPU. The provisional
+dataset consisted of 775 training images and
+166 validation images.
+
+The model was trained for 10 epochs using
+stochastic gradient descent with momentum
+and a step-based learning rate scheduler.
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \begin{tabular}{lc}
+        \toprule
+        \textbf{Hyperparameter} & \textbf{Value} \\
+        \midrule
+        Backbone & ResNet50 FPN \\
+        Pretrained weights & COCO \\
+        Epochs & 10 \\
+        Batch size & 2 \\
+        Image size setting & 640 \\
+        Optimizer & SGD \\
+        Learning rate & 0.005 \\
+        Momentum & 0.9 \\
+        Weight decay & 0.0005 \\
+        Scheduler & StepLR \\
+        Step size & 3 \\
+        Gamma & 0.1 \\
+        Random seed & 42 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Faster R-CNN training configuration.}
+    \label{tab:frcnn_config}
+\end{table}
+
+The checkpoint corresponding to the highest
+validation mAP@0.50:0.95 was selected.
+The best performance was achieved at epoch 8.
+
+\subsection{Training Performance}
+
+The Faster R-CNN training loss decreased from
+approximately 0.1583 during the first epoch
+to 0.0451 during the final epoch, indicating
+continued optimization of the training objective.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]
+    {figures/training_loss.png}
+    \caption{Faster R-CNN training loss across
+    ten fine-tuning epochs.}
+    \label{fig:frcnn_loss}
+\end{figure}
+
+Validation performance was monitored after each
+epoch to ensure that model selection was based
+on detection accuracy rather than training
+loss alone.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]
+    {figures/validation_map.png}
+    \caption{Validation mAP across Faster R-CNN
+    training epochs.}
+    \label{fig:frcnn_map}
+\end{figure}
+
+
+\subsection{Evaluation Methodology}
+
+A unified evaluation pipeline was implemented using
+TorchMetrics to provide consistent performance
+measurements across different object detection
+architectures.
+
+Ground-truth annotations were originally represented
+in normalized YOLO bounding box format. These
+annotations were converted into absolute pixel
+coordinates using the corner-based representation
+$(x_{\min}, y_{\min}, x_{\max}, y_{\max})$.
+
+Predictions from YOLO and Faster R-CNN were
+standardized into bounding boxes, confidence scores,
+and class labels before being processed by the
+shared evaluator.
+
+A confidence threshold of 0.001 and a maximum
+of 100 detections per image were used for the
+baseline evaluations.
+
+\subsection{Evaluation Metrics}
+
+Detection performance was evaluated using
+Intersection over Union (IoU) and mean Average
+Precision (mAP).
+
+IoU measures the overlap between a predicted
+bounding box $B_p$ and a ground-truth bounding
+box $B_g$:
+
+\begin{equation}
+    \mathrm{IoU}(B_p,B_g) =
+    \frac{|B_p \cap B_g|}
+    {|B_p \cup B_g|}.
+\end{equation}
+
+Average Precision (AP) summarizes the
+precision-recall relationship for a particular
+object class. Mean Average Precision is calculated
+by averaging AP across all object classes:
+
+\begin{equation}
+    \mathrm{mAP}_{t} =
+    \frac{1}{C}\sum_{c=1}^{C}\mathrm{AP}_{c,t},
+\end{equation}
+
+where $C$ represents the number of object classes
+and $t$ represents the IoU threshold.
+
+The following metrics were used:
+
+\begin{itemize}
+    \item \textbf{mAP@0.50:} Mean Average Precision
+    at an IoU threshold of 0.50.
+
+    \item \textbf{mAP@0.50:0.95:} Mean Average
+    Precision averaged across ten IoU thresholds
+    from 0.50 to 0.95 in increments of 0.05.
+
+    \item \textbf{mAP@0.75:} Mean Average Precision
+    at a stricter IoU threshold of 0.75.
+
+    \item \textbf{Per-class AP:} Average Precision
+    calculated independently for upright and
+    fallen scooters across IoU thresholds from
+    0.50 to 0.95.
+\end{itemize}
+
+Per-class AP was particularly important for
+identifying differences in detection performance
+between the two scooter orientations.
+
+\subsection{Evaluation Pipeline Verification}
+
+The shared evaluation pipeline was verified using
+five synthetic test scenarios:
+
+\begin{itemize}
+    \item Perfect predictions.
+    \item Incorrect bounding box locations.
+    \item Incorrect class predictions.
+    \item Empty predictions.
+    \item Partial detections.
+\end{itemize}
+
+These tests examined whether the evaluator
+responded appropriately to different detection
+outcomes under controlled conditions.
+
+The saved Faster R-CNN checkpoint was subsequently
+reloaded and evaluated independently using the
+reusable checkpoint evaluation script.
+
+All five reported validation metrics were reproduced
+to four decimal places, demonstrating consistency
+between the original training-time evaluation and
+the checkpoint-based evaluation.
+
+% TODO: Include comparison against native
+% Ultralytics validation after receiving
+% fine-tuned YOLO checkpoints.
+
+
+\subsection{Preliminary Baseline Results}
+
+Both baseline detectors were evaluated on the
+same provisional validation split containing
+166 images. The results are summarized in
+Table~\ref{tab:baseline_results}.
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{lcc}
+        \toprule
+        \textbf{Metric} &
+        \textbf{YOLO26n} &
+        \textbf{Faster R-CNN} \\
+        \midrule
+        mAP@0.50 & 10.58 & \textbf{66.23} \\
+        mAP@0.50:0.95 & 5.66 & \textbf{43.42} \\
+        mAP@0.75 & 5.36 & \textbf{49.05} \\
+        Upright AP & 11.32 & \textbf{67.26} \\
+        Fallen AP & 0.00 & \textbf{19.58} \\
+        \bottomrule
+    \end{tabular}
+    \caption{Baseline detection performance on the
+    provisional validation dataset. YOLO26n was
+    evaluated without task-specific fine-tuning.
+    All values are percentages.}
+    \label{tab:baseline_results}
+\end{table}
+
+Faster R-CNN achieved higher performance across
+all reported detection metrics. In particular,
+mAP@0.50 increased from 10.58\% for pretrained
+YOLO26n to 66.23\% for fine-tuned Faster R-CNN,
+representing an improvement of 55.65 percentage
+points.
+
+Similarly, mAP@0.50:0.95 increased from 5.66\%
+to 43.42\%, indicating improved detection
+performance across multiple localization
+thresholds.
+
+These results highlight the potential benefit
+of task-specific adaptation for scooter detection.
+However, since the two baselines differ in both
+architecture and training strategy, the observed
+improvement cannot be attributed exclusively
+to either factor.
+
+\paragraph{Orientation Classification.}
+
+The pretrained YOLO26n baseline achieved zero
+average precision for fallen scooters because
+the adopted COCO category mapping does not
+produce predictions for this class.
+
+In contrast, Faster R-CNN achieved an AP of
+67.26\% for upright scooters and 19.58\% for
+fallen scooters.
+
+The substantial difference between the two
+classes suggests that fallen scooter detection
+remains a challenging aspect of the task.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]
+    {figures/per_class_ap.png}
+    \caption{Per-class Average Precision for
+    upright and fallen scooters across Faster
+    R-CNN fine-tuning epochs.}
+    \label{fig:frcnn_class_ap}
+\end{figure}
+
+As shown in Figure~\ref{fig:frcnn_class_ap},
+the difference in class-specific performance
+was monitored throughout training.
+
+The lower performance of the fallen scooter
+class may be partially explained by its
+underrepresentation within the training
+dataset.
+
+
+\subsection{Held-Out Test Evaluation}
+
+Both baseline models were evaluated on the reserved
+test split of Provisional v1 Rev2, consisting of
+166 images. The previously selected checkpoints
+were evaluated without additional training or
+test-set hyperparameter tuning.
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{lcc}
+        \toprule
+        \textbf{Metric} &
+        \textbf{YOLO26n} &
+        \textbf{Faster R-CNN} \\
+        \midrule
+        mAP@0.50 & 11.12 & \textbf{62.48} \\
+        mAP@0.50:0.95 & 4.87 & \textbf{38.61} \\
+        mAP@0.75 & 3.76 & \textbf{43.40} \\
+        Upright AP & 9.73 & \textbf{59.98} \\
+        Fallen AP & 0.00 & \textbf{17.24} \\
+        \bottomrule
+    \end{tabular}
+    \caption{Baseline detection performance on the
+    held-out test split. All values are percentages.}
+    \label{tab:baseline_test}
+\end{table}
+
+As shown in Table~\ref{tab:baseline_test},
+Faster R-CNN outperformed the unadapted YOLO26n
+baseline across all reported metrics, achieving
+62.48\% mAP@0.50 and 38.61\% mAP@0.50:0.95.
+
+Compared with its validation performance,
+Faster R-CNN exhibited decreases of 3.75 and
+4.81 percentage points in mAP@0.50 and
+mAP@0.50:0.95, respectively.
+
+The detector maintained substantially higher
+performance on upright scooters than fallen
+scooters. This suggests that orientation-specific
+detection remains challenging, particularly for
+the underrepresented fallen scooter category.
+
+These findings establish reference performance
+for comparison with the fine-tuned YOLO models.
+However, differences in architecture and training
+strategy prevent attributing the improvement
+exclusively to either factor.
+
+
+\subsection{Experimental Limitations}
+
+Several limitations should be considered when
+interpreting the baseline results.
+
+\paragraph{COCO Category Mapping.}
+The pretrained YOLO26n baseline relies on
+approximate bicycle and motorcycle category
+mappings rather than explicit scooter
+orientation predictions. Consequently, this
+baseline represents an unadapted general-purpose
+detector rather than a task-specific orientation
+classifier.
+
+\paragraph{Class Imbalance.}
+The underrepresentation of fallen scooters
+within the dataset may limit the model's ability
+to learn their visual characteristics. The
+difference in class-specific AP highlights the
+importance of evaluating both scooter
+orientations independently.
+
+\paragraph{Architectural Comparison.}
+The pretrained YOLO and fine-tuned Faster R-CNN
+baselines differ in architecture, training
+configuration, and task-specific adaptation.
+Therefore, their performance difference cannot
+establish the superiority of one architecture
+over another.
+
+A more informative architectural comparison
+requires the inclusion of fine-tuned YOLO
+models evaluated under the same dataset and
+evaluation conditions.
+
+\paragraph{Dataset Generalization.}
+
+Held-out test evaluation was conducted on
+Provisional v1 Rev2. Although the test split
+was reserved for evaluation, geographic
+separation and formal dataset release approval
+remain unconfirmed. These limitations should
+be considered when interpreting generalization
+performance.
