@@ -1,0 +1,5 @@
+split,images,upright_boxes,fallen_boxes,total_boxes,fallen_percentage,fallen_images,negative_images,location_verified,release_status
+train,775,797,28,825,3.39,26,0,False,provisional
+valid,166,168,6,174,3.45,4,0,False,provisional
+test,166,178,6,184,3.26,6,0,False,provisional
+all,1107,1143,40,1183,3.38,36,0,False,provisional

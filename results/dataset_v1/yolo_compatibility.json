@@ -1,0 +1,42 @@
+{
+  "test_date": "2026-11-25",
+  "ultralytics_version": "8.4.215",
+  "pytorch_version": "2.2.2",
+  "device": "CPU",
+  "image_size": 640,
+  "technical_compatibility": "PASS",
+  "datasets": {
+    "train_25": {
+      "images": 194,
+      "upright_boxes": 200,
+      "fallen_boxes": 7
+    },
+    "train_50": {
+      "images": 388,
+      "upright_boxes": 395,
+      "fallen_boxes": 14
+    },
+    "train_100": {
+      "images": 775,
+      "upright_boxes": 797,
+      "fallen_boxes": 28
+    },
+    "valid": {
+      "images": 166,
+      "upright_boxes": 168,
+      "fallen_boxes": 6
+    },
+    "test": {
+      "images": 166,
+      "upright_boxes": 178,
+      "fallen_boxes": 6
+    }
+  },
+  "class_mapping_passed": true,
+  "annotation_loading_passed": true,
+  "sample_image_loading_passed": true,
+  "nested_subsets_passed": true,
+  "cross_split_image_path_overlap": 0,
+  "model_training_performed": false,
+  "release_status": "provisional"
+}

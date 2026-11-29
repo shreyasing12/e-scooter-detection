@@ -1,0 +1,41 @@
+[
+  {
+    "experiment_percentage": 25,
+    "training_images": 194,
+    "actual_training_percentage": 25.03,
+    "upright_boxes": 200,
+    "fallen_boxes": 7,
+    "fallen_images": 7,
+    "validation_images": 166,
+    "test_images": 166,
+    "training_groups": 194,
+    "random_seed": 42,
+    "release_status": "provisional"
+  },
+  {
+    "experiment_percentage": 50,
+    "training_images": 388,
+    "actual_training_percentage": 50.06,
+    "upright_boxes": 395,
+    "fallen_boxes": 14,
+    "fallen_images": 13,
+    "validation_images": 166,
+    "test_images": 166,
+    "training_groups": 388,
+    "random_seed": 42,
+    "release_status": "provisional"
+  },
+  {
+    "experiment_percentage": 100,
+    "training_images": 775,
+    "actual_training_percentage": 100.0,
+    "upright_boxes": 797,
+    "fallen_boxes": 28,
+    "fallen_images": 26,
+    "validation_images": 166,
+    "test_images": 166,
+    "training_groups": 775,
+    "random_seed": 42,
+    "release_status": "provisional"
+  }
+]

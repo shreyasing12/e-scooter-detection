@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/shreyasing12/e-scooter-detection.git",
+  "reference_commit": "59023abfa0a4412df02913abb3fa2e5683036582",
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "dataset_archive_sha256": "5170b8f2002d7e5f76517524f8cc0b8acff848808b62f8b79e27e46d72d588c3",
+  "scripts": [
+    {
+      "repository_path": "scripts/setup_provisional_dataset.py",
+      "sha256": "c1da7de2036d5d3373621882f622df73bd156ac9d7dc9679da06a25545f716b2"
+    },
+    {
+      "repository_path": "scripts/validate_exported_dataset.py",
+      "sha256": "553f3d9e45ba7d446ef9b690ed85c83fab20934248870e5fc873524016a34874"
+    },
+    {
+      "repository_path": "scripts/prepare_provisional_ablations.py",
+      "sha256": "1d7396e809038748a84a463da70e078bbf3ba3917fafa5d3e9e16cefbd30fb10"
+    }
+  ],
+  "dataset_archive_included": false,
+  "model_checkpoints_included": false
+}

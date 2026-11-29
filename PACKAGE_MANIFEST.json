@@ -1,28 +1,88 @@
 {
+  "manifest_version": 2,
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "scope": "Repository snapshot at Data Lead audit",
+  "hash_algorithm": "SHA256",
+  "text_hash_policy": "Normalize CRLF to LF for listed text formats",
+  "binary_hash_policy": "Exact file bytes",
+  "self_excluded": true,
   "files": [
     {
-      "file": "scripts/check_dataset.py",
-      "sha256": "c72207454b73897652ed6b3ecf69408abf9f1060e805db33a2e65d514d2c91be"
+      "file": ".gitignore",
+      "sha256": "fb9768bb9be1efa384f96f97d43c3228b3bd391915a862b35642fd0b8fd062fe"
     },
     {
-      "file": "scripts/plan_location_split.py",
-      "sha256": "378618328e5fac9b4b62905d70c2f4cfc2c4c2e2d2641b65b0c5185903daa42d"
+      "file": "README.md",
+      "sha256": "5feacdb93f2387cc894779083fdc7a6e90a3720aa1c202c7bb8a9b6d3d609fb1"
     },
     {
-      "file": "scripts/build_final_dataset.py",
-      "sha256": "5c78c2296e2a24a08a3d90b2cfa924f948f5c84303e7bbe16a85fa671fead468"
+      "file": "README_DATA_LEAD.md",
+      "sha256": "4bc178ecc8eff3c7b50c2a0374d3e8e011761cd3f56b44671b45c32d01fbeac1"
     },
     {
-      "file": "scripts/generate_dataset_statistics.py",
-      "sha256": "011c0a62dac1373a6da17a39798675d618d6de28835f67b9d29792fe6d4832fe"
+      "file": "docs/collection_tracker.csv",
+      "sha256": "13d3a8e01234d459f87d0140d45e8ebd3286e6eed2a5ed2008f578be78dd2f54"
     },
     {
-      "file": "scripts/prepare_data_ablations.py",
-      "sha256": "cae139b21517c92b0bb1f90cb752dd5f394f3af3280bc9dce84bd332c3afc951"
+      "file": "docs/data_lead_handoff.md",
+      "sha256": "9bfab2f7bb1194b78da502a5e61d731adad24d11dfff51b4eb8f9210fbd7a30e"
     },
     {
-      "file": "scripts/make_contact_sheets.py",
-      "sha256": "0fe9c33eca5285225f46c19feeeaa5c2bbddf9d423d327693729cb4cc0eb7aca"
+      "file": "docs/data_lead_remaining_tasks.md",
+      "sha256": "67343d82397b63192450d25f914291facd56587a72a61563a2080b5033da6d34"
+    },
+    {
+      "file": "docs/dataset_v1_handoff.md",
+      "sha256": "2441f9ff05f9c238536d0b9e221f0cc73917b8a33ed986ee03c41ce6049cf67e"
+    },
+    {
+      "file": "docs/dataset_v1_verification_update.md",
+      "sha256": "8310bc2069510a9a050d527a4f40054df05435d3d9e255c04fd0c99c11ac0ea4"
+    },
+    {
+      "file": "docs/figures/dataset_v1/01_dataset_partitions.pdf",
+      "sha256": "44241f62d9f4f03d784e1fbda2e4fe99cd8116041d3542bebc10ea5ece783ea0"
+    },
+    {
+      "file": "docs/figures/dataset_v1/01_dataset_partitions.png",
+      "sha256": "bcd85f610ccf03e46f5419e07d67d571bf73a9c9c844ad097fb8cb5219ed12aa"
+    },
+    {
+      "file": "docs/figures/dataset_v1/02_class_distribution.pdf",
+      "sha256": "99072eecb43aecf9451f964f3bd847fc6b164d5d019c5f464aa9e519fc99b823"
+    },
+    {
+      "file": "docs/figures/dataset_v1/02_class_distribution.png",
+      "sha256": "66f9023941d1cfe2f91714ea9b57edcc2bf908b2b29d653de4568d02aa9b8de2"
+    },
+    {
+      "file": "docs/figures/dataset_v1/03_training_subsets.pdf",
+      "sha256": "cc4ea3bbdadc74e8571b29d8a72c44843d30e2b57caf9521aac31c9d7fb941a5"
+    },
+    {
+      "file": "docs/figures/dataset_v1/03_training_subsets.png",
+      "sha256": "19b0b77909e0823a7fe5a6c7003082b7da98f9b950cba8e7a6d23bac5985152d"
+    },
+    {
+      "file": "docs/figures/dataset_v1/04_source_distribution.pdf",
+      "sha256": "eb881d22f33f32987c9b822a98031ac808ab79c5bf933fab910b1e5dd5a8e49d"
+    },
+    {
+      "file": "docs/figures/dataset_v1/04_source_distribution.png",
+      "sha256": "cb108a46fa7ac936535b035dfa652e3cfa61d4253f49cb5c061db023882ef1a0"
+    },
+    {
+      "file": "docs/figures/dataset_v1/05_curation_workflow.pdf",
+      "sha256": "221f2487c1674e3580e8e9fa11fb682e18c430ec9fe6942ef3bf3e137996c566"
+    },
+    {
+      "file": "docs/figures/dataset_v1/05_curation_workflow.png",
+      "sha256": "fa3927e5291d4ced679e6231c285a95c7450875fc653b6bc46a5831524ccec1c"
+    },
+    {
+      "file": "docs/figures/dataset_v1/README.md",
+      "sha256": "f9f391f9a8a5eb20c608a17e35918e9178e22af910cd548bac88dd572755c074"
     },
     {
       "file": "docs/labeling_guide.md",
@@ -30,33 +90,119 @@
     },
     {
       "file": "docs/photo_collection_instructions.md",
-      "sha256": "c3c478decda89f7a8840d7a34f1d9b43a53102a70933728a409ca630dcfdcf33"
-    },
-    {
-      "file": "docs/collection_tracker.csv",
-      "sha256": "fdbf346973f51f4b96533bf467966ee308b4d81309a8e15b9ef0698982626fe6"
-    },
-    {
-      "file": "docs/data_lead_handoff.md",
-      "sha256": "01056cb33901b4d4bbd001ab44640b192ec356d5b669b59544ec482c783a1523"
-    },
-    {
-      "file": "docs/data_lead_remaining_tasks.md",
-      "sha256": "fb62fb876f562783cc137c0557925ceee3c2361eed57ca2cb947380283d16c6f"
-    },
-    {
-      "file": "docs/report/data_lead_sections.md",
-      "sha256": "f91744aa3839171908eb95302ec16066a174aa073aa82b0dfa9342f3f0d98987"
+      "sha256": "1ef017aacb72b53fa100281333ee85787b3c8a2195591ca0d5976739ce2f7c53"
     },
     {
       "file": "docs/presentation/data_lead_slides.md",
-      "sha256": "fff7509d5cb684a04ca2ed23cdc62b4ac1c6bb2248f8914477ef32a02231ec85"
+      "sha256": "c32d6d195aeb3b598bb017e3559eb5aac490457621fbf60fd7ea2221a2b3e6cd"
+    },
+    {
+      "file": "docs/presentation/data_lead_slides_v1.md",
+      "sha256": "95b6c33a86d0950cbb5029c707a5424e73874843cc8e42943f8a5eaf5ebbb72c"
+    },
+    {
+      "file": "docs/report/data_lead_sections.md",
+      "sha256": "7b4999001a541d42c2ef1bc29b56787f289588c26d20a9b6a759d4338e11f6a1"
+    },
+    {
+      "file": "docs/report/data_lead_sections_v1.md",
+      "sha256": "53f43c91bd86928630dfd38649691f9371515df57c19a8ebf5a25201be1210a1"
     },
     {
       "file": "results/data_lead_audit/shreya_import_audit.json",
       "sha256": "23caeed4630a2000aa852335cf238d9a71b86bdd5e2f900112f912c47afd0192"
+    },
+    {
+      "file": "results/dataset_v1/ablation_statistics.csv",
+      "sha256": "b2c928797d6651bce0ee787b808595f53dbf611c62989bfcc89202cb5137cdc1"
+    },
+    {
+      "file": "results/dataset_v1/ablation_statistics.json",
+      "sha256": "b932940e18a1637a73e759088dc81ce0fb5d93d4f474519f8c9885076a53c112"
+    },
+    {
+      "file": "results/dataset_v1/data_preparation_record.json",
+      "sha256": "30082b6a06bc0ae435c26e949fd522c31ed9d1d488895fe250e4a74549431a55"
+    },
+    {
+      "file": "results/dataset_v1/dataset_integrity.json",
+      "sha256": "50d35248bfd060047c5d6c1e72bfca30ae0a869aed6914815357b7c69f24323e"
+    },
+    {
+      "file": "results/dataset_v1/dataset_statistics.csv",
+      "sha256": "75230e72bfc385e98d4e5261a41ef87f1c79940bce7ed0bfcf5c0a5863988eb4"
+    },
+    {
+      "file": "results/dataset_v1/dataset_statistics.json",
+      "sha256": "c4e37bfa373f82d1365be3f4bb4d234ea64a92b81994b854714ad459457e3fc6"
+    },
+    {
+      "file": "results/dataset_v1/package_info.json",
+      "sha256": "8ba7b0ac2196df2c882efe76f45e6dcba02f5c2faa6a16a407b71ac53091bad6"
+    },
+    {
+      "file": "results/dataset_v1/source_distribution.csv",
+      "sha256": "97fadb2e21e134d2a43be9fcf0e5789fef037df5e3ac4cc951ecd5c4fff8fffa"
+    },
+    {
+      "file": "results/dataset_v1/source_verification.json",
+      "sha256": "dc2af5bc47a16d3c0d4cd3cd5b4afb2c6c07af4088dbbc91127872ebba3ba17e"
+    },
+    {
+      "file": "results/dataset_v1/technical_audit.json",
+      "sha256": "e1ff843b58725a3b8cfad739b4383e5d86c22551656c4da7693d20ffbaad23dd"
+    },
+    {
+      "file": "results/dataset_v1/validation_report.json",
+      "sha256": "ac2146418403b3295beff75b503f98d7ab4cbf3a2f337039e16f5a02bfd1926b"
+    },
+    {
+      "file": "results/dataset_v1/yolo_compatibility.json",
+      "sha256": "dbf8505c26af35e016bf274e6656c66e3a9618bd36ceccaf55ec8e304d6df071"
+    },
+    {
+      "file": "scripts/README.md",
+      "sha256": "24e751d4a7c9a7650193713c8aa7ea2155c6589aeb3a89c36f12fadb10ebb0ac"
+    },
+    {
+      "file": "scripts/build_final_dataset.py",
+      "sha256": "5c78c2296e2a24a08a3d90b2cfa924f948f5c84303e7bbe16a85fa671fead468"
+    },
+    {
+      "file": "scripts/check_dataset.py",
+      "sha256": "c72207454b73897652ed6b3ecf69408abf9f1060e805db33a2e65d514d2c91be"
+    },
+    {
+      "file": "scripts/generate_dataset_statistics.py",
+      "sha256": "011c0a62dac1373a6da17a39798675d618d6de28835f67b9d29792fe6d4832fe"
+    },
+    {
+      "file": "scripts/make_contact_sheets.py",
+      "sha256": "0fe9c33eca5285225f46c19feeeaa5c2bbddf9d423d327693729cb4cc0eb7aca"
+    },
+    {
+      "file": "scripts/plan_location_split.py",
+      "sha256": "378618328e5fac9b4b62905d70c2f4cfc2c4c2e2d2641b65b0c5185903daa42d"
+    },
+    {
+      "file": "scripts/prepare_data_ablations.py",
+      "sha256": "cae139b21517c92b0bb1f90cb752dd5f394f3af3280bc9dce84bd332c3afc951"
+    },
+    {
+      "file": "scripts/prepare_provisional_ablations.py",
+      "sha256": "1d7396e809038748a84a463da70e078bbf3ba3917fafa5d3e9e16cefbd30fb10"
+    },
+    {
+      "file": "scripts/setup_provisional_dataset.py",
+      "sha256": "c1da7de2036d5d3373621882f622df73bd156ac9d7dc9679da06a25545f716b2"
+    },
+    {
+      "file": "scripts/validate_exported_dataset.py",
+      "sha256": "553f3d9e45ba7d446ef9b690ed85c83fab20934248870e5fc873524016a34874"
     }
   ],
-  "missing_optional_files": [],
-  "note": "Prepared for review; not yet committed or pushed."
+  "previous_manifest_file_count": 14,
+  "dataset_archive_included": false,
+  "release_status": "provisional",
+  "note": "Snapshot of Data Lead audit files; regenerate after subsequent repository changes."
 }

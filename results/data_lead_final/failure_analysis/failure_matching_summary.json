@@ -1,0 +1,33 @@
+{
+  "model": "YOLO26n",
+  "data_fraction": 100,
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "evaluation_split": "valid",
+  "validation_images": 166,
+  "confidence_threshold": 0.25,
+  "matching_iou_threshold": 0.5,
+  "localization_iou_threshold": 0.1,
+  "matching_method": "staged greedy one-to-one IoU matching",
+  "ground_truth_boxes": 174,
+  "prediction_boxes": 189,
+  "event_counts": {
+    "true_positive": 163,
+    "orientation_error": 3,
+    "localization_error": 2,
+    "false_positive": 21,
+    "false_negative": 6
+  },
+  "effective_true_positives": 163,
+  "effective_false_positives": 26,
+  "effective_false_negatives": 11,
+  "diagnostic_precision": 0.8624338624338624,
+  "diagnostic_recall": 0.9367816091954023,
+  "diagnostic_f1": 0.8980716253443526,
+  "images_with_errors": 26,
+  "images_without_errors": 140,
+  "failure_matching_completed": true,
+  "visual_failure_review_completed": false,
+  "reserved_test_evaluated": false,
+  "model_retrained": false
+}

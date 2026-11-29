@@ -1,0 +1,11 @@
+{
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "total_images": 1107,
+  "contact_sheets_prepared": 19,
+  "confirmed_lighting_classifications": 0,
+  "dataset_wide_lighting_review_completed": false,
+  "capture_time_verified": false,
+  "preliminary_statistics_included": false,
+  "reason": "Dataset-wide lighting classifications have not been reliably verified image by image."
+}

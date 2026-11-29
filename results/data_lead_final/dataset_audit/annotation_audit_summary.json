@@ -1,0 +1,57 @@
+{
+  "audit_date_utc": "2026-11-27T23:24:27.628543+00:00",
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "audit_status": "PASS",
+  "manual_review_decisions": 1189,
+  "manual_review_status_counts": {
+    "approved": 1109,
+    "rejected": 15,
+    "deferred": 65
+  },
+  "frozen_images": 1107,
+  "approved_but_excluded": [
+    "sanvi_00134",
+    "sanvi_00156"
+  ],
+  "frozen_without_approval": [],
+  "matching_annotation_records": 1107,
+  "mismatched_annotation_records": 0,
+  "annotation_match_percentage": 100.0,
+  "split_statistics": {
+    "train": {
+      "images": 775,
+      "upright_boxes": 797,
+      "fallen_boxes": 28
+    },
+    "valid": {
+      "images": 166,
+      "upright_boxes": 168,
+      "fallen_boxes": 6
+    },
+    "test": {
+      "images": 166,
+      "upright_boxes": 178,
+      "fallen_boxes": 6
+    }
+  },
+  "source_image_counts": {
+    "sanvi": 931,
+    "shreya": 176
+  },
+  "potential_validation_annotation_concerns": 9,
+  "independent_annotation_verification_completed": false,
+  "source_permissions_confirmed": false,
+  "geographic_separation_verified": false,
+  "additional_dataset_merged": false,
+  "reserved_test_inference_performed": false,
+  "model_retrained": false,
+  "dataset_modified": false,
+  "source_record_hashes": {
+    "manual_review_progress": "48c861e111a4e800a0c8a365965055af99dbd3507638bd99f870ec385ae03caa",
+    "split_manifest": "ed8c463bbb1913bb7debfac9d13b701bed8939bd808b015a47e46530bd24cb9f",
+    "completed_visual_review": "da5e307c46e0dee95185749757990b0abd01435b0fdd95223df42daa4b0309b0"
+  },
+  "annotation_comparison_tolerance": 1e-06,
+  "interpretation": "Frozen annotations match recorded manual review decisions. This does not establish independent semantic correctness."
+}

@@ -1,0 +1,305 @@
+{
+  "manifest_version": 1,
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "hash_algorithm": "SHA256",
+  "self_excluded": true,
+  "previous_package_manifest_preserved": true,
+  "files": [
+    {
+      "file": "results/data_lead_final/ablation/README.md",
+      "sha256": "e00e2ff964b84c966e032f2074d458b01735ffb2eedac6706f45704e6153d2f1",
+      "bytes": 1296
+    },
+    {
+      "file": "results/data_lead_final/ablation/ablation_findings.json",
+      "sha256": "9ae6828b1e5c25010fdbedd3c89bad67de9d1254b21edce55d246d0aae6f0e81",
+      "bytes": 728
+    },
+    {
+      "file": "results/data_lead_final/ablation/ablation_report_table_percent.csv",
+      "sha256": "b1021e22256042cecc3cfc14756d3d927b291d94532d4449453a6f256269c1ab",
+      "bytes": 322
+    },
+    {
+      "file": "results/data_lead_final/ablation/ablation_results.csv",
+      "sha256": "dd041a5e40b807bc8d8f27e9e284d5bc8c1d194e1aaf2c29eb093a70317ab597",
+      "bytes": 1210
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/01_data_fraction_performance.pdf",
+      "sha256": "ba59cfc9d297a9f0c0f20b9c865ff6dba9c21215bc60feb7b9a80c375e605386",
+      "bytes": 16324
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/01_data_fraction_performance.png",
+      "sha256": "4371d391e44d2fa637c77a9cde3bdefcf5261b0cd1f2fceb184a360f8fe8984c",
+      "bytes": 104368
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/02_per_class_performance.pdf",
+      "sha256": "8fc8c56c1e7cf00595c25f50427c8dd80cff0c753a0cb35bdb1e9ca4f4cf287c",
+      "bytes": 16164
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/02_per_class_performance.png",
+      "sha256": "63a81a38a7aa07b4a929292f1a0df9599832c4f2c8f62df80d3fe2f450794aad",
+      "bytes": 91154
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/03_precision_recall.pdf",
+      "sha256": "7d0ea9a664529989f5c4a241ed3e3b366459d1c8735c6cd53b9b7cd8567c7142",
+      "bytes": 14874
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/03_precision_recall.png",
+      "sha256": "8dca4240934ce37b983e0289273fac4664742e35878684de7e29e29912e0349a",
+      "bytes": 112193
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/04_training_time.pdf",
+      "sha256": "cf6745a2cc3d0491a6448ff573ee395b4192e7c5a7175b89c4955fdfc53a2f76",
+      "bytes": 11428
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/04_training_time.png",
+      "sha256": "183b4d9c030cc29ff76aeb48f09530442105ba9f0587d9efa8f2cfcfbcb47e2f",
+      "bytes": 65402
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/05_validation_learning_curves.pdf",
+      "sha256": "a9f4e6d9fc6ef404f1ddf932f4677cdf4778860107b74ee8b746a31e56ead7e6",
+      "bytes": 17847
+    },
+    {
+      "file": "results/data_lead_final/ablation/figures/05_validation_learning_curves.png",
+      "sha256": "8da08dd76c690eb8c07f8e0aa3ad36074528a7462df7681f49a87399a8f8bc68",
+      "bytes": 281314
+    },
+    {
+      "file": "results/data_lead_final/ablation/run_log.csv",
+      "sha256": "0bb03207276cdeefb9276ce956d02ee5d44c88c913b24205ab0c9b4d79348564",
+      "bytes": 745
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/additional_dataset_screening/contact_sheet_generation.json",
+      "sha256": "12e62a83b77904582017810ad23f57459661c4810ddafc0aaaafe0cf0a98bebf",
+      "bytes": 222
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/additional_dataset_screening/duplicate_screening.json",
+      "sha256": "5907ae1a3b4093e9ac58688f4d214b1518df857b502db28a42f187a16df88be0",
+      "bytes": 540
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/additional_dataset_screening/duplicate_visual_review.json",
+      "sha256": "106ab75954b937e383df58c7c4430f45204689e2003253ea7671682705420853",
+      "bytes": 505
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/additional_dataset_screening/full_resolution_review_preparation.json",
+      "sha256": "ce9cf689e39638f638df4cb2e7cd327189284bb487455c766bc4daf0740a3e80",
+      "bytes": 384
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/additional_dataset_screening/full_visual_screening.json",
+      "sha256": "df8ddbdcc4197a0d7fdb35246954c08f2faa1eaabadfd76529bf03ebffe8b2c5",
+      "bytes": 779
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/additional_dataset_screening/status.json",
+      "sha256": "73ea0ec19391345b59b4a36ba4d0d247474f7f8f2a022811a6848987eb7d2c1a",
+      "bytes": 344
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/additional_dataset_screening/technical_validation.json",
+      "sha256": "ce384bef3236b3b4d637772e35780909e51dff4f2e76819c5fe0267056d79336",
+      "bytes": 391
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/annotation_audit_summary.json",
+      "sha256": "4498f66ef261c4856059959ecccc57ba9b09610770c9bd6aaefb87c97b80b7e3",
+      "bytes": 1747
+    },
+    {
+      "file": "results/data_lead_final/dataset_audit/lighting_verification_status.json",
+      "sha256": "f401f75df14351d198ca1e31e5bb64596e95bb83985b5c666a01ddcaf29fd925",
+      "bytes": 397
+    },
+    {
+      "file": "results/data_lead_final/deliverable_status.json",
+      "sha256": "b04ff95cf199b9aa3716f786833e77e8ae720fdbdd164f19bca8406abb5aac87",
+      "bytes": 1717
+    },
+    {
+      "file": "results/data_lead_final/failure_analysis/failure_matching_summary.json",
+      "sha256": "1caeb27a71682174313724fc016ee352560f2b18806c087a5b6a0fe5e30ae665",
+      "bytes": 988
+    },
+    {
+      "file": "results/data_lead_final/failure_analysis/final_review_status.json",
+      "sha256": "3095b8af79098863544d588949f3a1973b6cc3f4ad87306bdf94ca6eb35617c8",
+      "bytes": 544
+    },
+    {
+      "file": "results/data_lead_final/failure_analysis/prediction_summary.json",
+      "sha256": "301256f2a09cc023518269006cb3864d08b740868b7ffcc2a9922f93cb6c6155",
+      "bytes": 673
+    },
+    {
+      "file": "results/data_lead_final/failure_analysis/visual_failure_category_counts.csv",
+      "sha256": "965c70ef3ecd4ac71c5515da7df34501d28fc10101b25226bc0ed7f6b62fb5fb",
+      "bytes": 60
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_100/args.yaml",
+      "sha256": "efa09c19069bddc958429aaed1065cd060ae7952c0de0517931c6bf18b3ac481",
+      "bytes": 1757
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_100/experiment_config.json",
+      "sha256": "cdf9ae7d44b03399d14d8d87b89e349a26352aa40f59b6f45cf1f6092f85f604",
+      "bytes": 1910
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_100/experiment_summary.json",
+      "sha256": "ec00e6d3740ce368cfd93166b3d62f4f13ba6fb70088f4d491e181f27cf39080",
+      "bytes": 731
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_100/results.csv",
+      "sha256": "315b88a6e15a9e8f67503fa06258a398c660b95875a1d1d9302e5fe03f3227f9",
+      "bytes": 12118
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_25/args.yaml",
+      "sha256": "b15dbb0d7921722928fcaf6469a4e9b279e7d8aefd305677cf83e913b8282dc6",
+      "bytes": 1754
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_25/experiment_config.json",
+      "sha256": "cdf9ae7d44b03399d14d8d87b89e349a26352aa40f59b6f45cf1f6092f85f604",
+      "bytes": 1910
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_25/experiment_summary.json",
+      "sha256": "70cb7c738be014632291cc0bf7c9ee7112cb966af85847ddb1e899f7abf1acd9",
+      "bytes": 728
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_25/results.csv",
+      "sha256": "f2cd00fa09bf2543cf724e4df50f9645965156640af71677785f5b4cf06e7bfd",
+      "bytes": 12132
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_50/args.yaml",
+      "sha256": "8416e2b8a6589e8923d43779998c40558dd8561ecd730454eb9a5c3829433b7b",
+      "bytes": 1754
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_50/experiment_config.json",
+      "sha256": "cdf9ae7d44b03399d14d8d87b89e349a26352aa40f59b6f45cf1f6092f85f604",
+      "bytes": 1910
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_50/experiment_summary.json",
+      "sha256": "dfcc966e8cf28f5258561f4a3b24073f45367f4a1c31a4c7714ab582a8e460e1",
+      "bytes": 727
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/fraction_50/results.csv",
+      "sha256": "3e284aba2cd713d7e3ec418c97e1147f8e1b2cfe661bb3766ee55020d9b894aa",
+      "bytes": 12102
+    },
+    {
+      "file": "results/data_lead_final/training_evidence/training_archive_references.json",
+      "sha256": "a67eadb0c20f852daeb56d7b0b2cee4fbfd45bfa76c788adeb69029cb6a99ec6",
+      "bytes": 977
+    },
+    {
+      "file": "docs/data_lead_final/README.md",
+      "sha256": "0bacfb69e096ae08b708cec5b24ed79227100228aa12cd341a0c7ce876978d6b",
+      "bytes": 1437
+    },
+    {
+      "file": "docs/data_lead_final/report/README.md",
+      "sha256": "8440e873ad9a9b6c1aeb827106fb6555316c815c559b2fe0775d910acf00bbf5",
+      "bytes": 1010
+    },
+    {
+      "file": "docs/data_lead_final/report/data_lead_sections.md",
+      "sha256": "bf2a857e45ba37591895d002b7df1b5a0ec6c3b7fcdd4d7737e56001631f9e46",
+      "bytes": 13542
+    },
+    {
+      "file": "docs/data_lead_final/report/data_lead_sections.tex",
+      "sha256": "c703661e90f7b085de4247e8b3ead3bb1d566c861880ed2892d676fe486bf141",
+      "bytes": 14960
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/01_data_fraction_performance.pdf",
+      "sha256": "ba59cfc9d297a9f0c0f20b9c865ff6dba9c21215bc60feb7b9a80c375e605386",
+      "bytes": 16324
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/01_data_fraction_performance.png",
+      "sha256": "4371d391e44d2fa637c77a9cde3bdefcf5261b0cd1f2fceb184a360f8fe8984c",
+      "bytes": 104368
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/01_dataset_partitions.pdf",
+      "sha256": "44241f62d9f4f03d784e1fbda2e4fe99cd8116041d3542bebc10ea5ece783ea0",
+      "bytes": 16961
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/01_dataset_partitions.png",
+      "sha256": "bcd85f610ccf03e46f5419e07d67d571bf73a9c9c844ad097fb8cb5219ed12aa",
+      "bytes": 106716
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/02_class_distribution.pdf",
+      "sha256": "99072eecb43aecf9451f964f3bd847fc6b164d5d019c5f464aa9e519fc99b823",
+      "bytes": 19574
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/02_class_distribution.png",
+      "sha256": "66f9023941d1cfe2f91714ea9b57edcc2bf908b2b29d653de4568d02aa9b8de2",
+      "bytes": 92974
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/02_per_class_performance.pdf",
+      "sha256": "8fc8c56c1e7cf00595c25f50427c8dd80cff0c753a0cb35bdb1e9ca4f4cf287c",
+      "bytes": 16164
+    },
+    {
+      "file": "docs/data_lead_final/report/figures/data_lead/02_per_class_performance.png",
+      "sha256": "63a81a38a7aa07b4a929292f1a0df9599832c4f2c8f62df80d3fe2f450794aad",
+      "bytes": 91154
+    },
+    {
+      "file": "docs/data_lead_final/report/preview.tex",
+      "sha256": "16a1ffcaf1763bc33c22336992a65d8f3405a3f20cb46f8a7910dbd8a3597941",
+      "bytes": 404
+    },
+    {
+      "file": "notebooks/data_lead/CS4391_Data_Fraction_Ablation.ipynb",
+      "sha256": "fa4331cf2b92512c68587bd05535ff0dd5e79c8204567a6545508788aac7a98d",
+      "bytes": 105527
+    },
+    {
+      "file": "notebooks/data_lead/README.md",
+      "sha256": "356c2c0a806a84bbf3a99bd04652f240bdf69e3a4efb5d67277ce0f86e428ee0",
+      "bytes": 969
+    },
+    {
+      "file": "notebooks/data_lead/dataset_dependencies.json",
+      "sha256": "f90a8377483a83fc47602169434386b2a133479c2c1d5f4c9d70eb0738180bc2",
+      "bytes": 886
+    },
+    {
+      "file": "notebooks/data_lead/repository_notebook_record.json",
+      "sha256": "ffe6afb08d4bd8143958b30359d488ad8b9d4cd7c0e9ddcd6235d3c8eedf4e43",
+      "bytes": 363
+    }
+  ]
+}

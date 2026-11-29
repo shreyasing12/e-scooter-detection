@@ -1,0 +1,31 @@
+{
+  "data_lead": "Roshini",
+  "dataset_version": "provisional_v1",
+  "package_revision": 2,
+  "candidate_review_decisions": 1189,
+  "approved_images_before_final_holds": 1109,
+  "rejected_images": 15,
+  "deferred_images": 65,
+  "subsequently_withheld_images": 2,
+  "final_dataset_images": 1107,
+  "upright_annotations": 1143,
+  "fallen_annotations": 40,
+  "completed_contributions": [
+    "External dataset auditing",
+    "Manual annotation verification",
+    "Upright and fallen orientation classification",
+    "Bounding-box corrections where necessary",
+    "Image curation",
+    "Duplicate and related-image screening",
+    "Dataset partitioning",
+    "Nested training subset preparation",
+    "Dataset statistics",
+    "Technical validation",
+    "YOLO dataset compatibility testing",
+    "Portable dataset packaging"
+  ],
+  "original_image_ownership_claimed": false,
+  "independent_annotation_crosscheck_completed": false,
+  "model_training_completed": false,
+  "release_status": "provisional"
+}
