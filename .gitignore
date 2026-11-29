@@ -259,3 +259,7 @@ Thumbs.db
 /outputs/
 *.safetensors
 *.engine
+
+# Local benchmarking folders
+data/
+weights/

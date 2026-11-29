@@ -1,0 +1,3 @@
+model,machine,device,device_name,imgsz,batch,warmup,runs,mean_ms_per_img,median_ms_per_img,p95_ms_per_img,fps,torch,cpu_threads
+yolo26n_pretrained,Laptop,cpu,"Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",640,1,20,100,75.71,74.12,84.57,13.21,2.15.0+cpu,8
+faster_rcnn,Laptop,cpu,"Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",640,1,5,30,1837.68,1859.96,2052.87,0.54,2.15.0+cpu,10
