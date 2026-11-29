@@ -1,4 +1,3 @@
-
 \section{Baselines and Evaluation}
 \label{sec:baselines}
 
@@ -8,7 +7,9 @@ To assess the effectiveness of task-specific fine-tuning
 for electric scooter detection and orientation
 classification, two baseline detectors were implemented:
 a pretrained YOLO26n detector without fine-tuning and a
-fine-tuned Faster R-CNN detector.
+fine-tuned Faster R-CNN detector. A task-specific
+YOLO26n checkpoint trained on the full training subset
+was subsequently evaluated using the same pipeline.
 
 \paragraph{Pretrained YOLO26n.}
 The first baseline uses YOLO26n initialized with
@@ -33,6 +34,15 @@ The model was initialized with COCO-pretrained
 weights, and its prediction head was replaced
 with a three-class head representing background,
 upright scooters, and fallen scooters.
+
+\paragraph{Fine-tuned YOLO26n.}
+The full-data YOLO26n checkpoint from the data-fraction
+experiment (\texttt{yolo26n\_640\_d100}) was used for
+the final comparison. Its recorded configuration uses
+100 epochs, an input size of 640, and a batch size of 16.
+The model predicts the upright and fallen scooter classes
+directly. The checkpoint was selected before test evaluation;
+no additional training or test-set tuning was performed.
 
 \subsection{Training Configuration}
 
@@ -126,7 +136,7 @@ shared evaluator.
 
 A confidence threshold of 0.001 and a maximum
 of 100 detections per image were used for the
-baseline evaluations.
+reported shared-evaluator runs.
 
 \subsection{Evaluation Metrics}
 
@@ -206,17 +216,15 @@ to four decimal places, demonstrating consistency
 between the original training-time evaluation and
 the checkpoint-based evaluation.
 
-% TODO: Include comparison against native
-% Ultralytics validation after receiving
-% fine-tuned YOLO checkpoints.
-
-
-\subsection{Preliminary Baseline Results}
-
-Both baseline detectors were evaluated on the
-same provisional validation split containing
-166 images. The results are summarized in
-Table~\ref{tab:baseline_results}.
+\paragraph{Native Ultralytics Cross-check.}
+The full-data fine-tuned YOLO26n checkpoint was independently
+evaluated on the same 166 validation images using the native
+Ultralytics evaluator (version 8.4.221). Both evaluations
+used an input size of 640, confidence threshold of 0.001,
+and a maximum of 100 detections per image. Native validation
+used batch size 1, rectangular batching disabled, and an IoU
+setting of 0.7. The results are shown in
+Table~\ref{tab:native_crosscheck}.
 
 \begin{table}[htbp]
     \centering
@@ -224,26 +232,56 @@ Table~\ref{tab:baseline_results}.
     \setlength{\tabcolsep}{4pt}
     \begin{tabular}{lcc}
         \toprule
-        \textbf{Metric} &
-        \textbf{YOLO26n} &
-        \textbf{Faster R-CNN} \\
+        \textbf{Metric} & \textbf{Shared} & \textbf{Native} \\
         \midrule
-        mAP@0.50 & 10.58 & \textbf{66.23} \\
-        mAP@0.50:0.95 & 5.66 & \textbf{43.42} \\
-        mAP@0.75 & 5.36 & \textbf{49.05} \\
-        Upright AP & 11.32 & \textbf{67.26} \\
-        Fallen AP & 0.00 & \textbf{19.58} \\
+        mAP@0.50 & 56.86 & 56.87 \\
+        mAP@0.50:0.95 & 48.15 & 48.13 \\
+        mAP@0.75 & 52.49 & 52.49 \\
+        Upright AP & 79.47 & 79.43 \\
+        Fallen AP & 16.83 & 16.83 \\
         \bottomrule
     \end{tabular}
-    \caption{Baseline detection performance on the
-    provisional validation dataset. YOLO26n was
-    evaluated without task-specific fine-tuning.
-    All values are percentages.}
+    \caption{Shared TorchMetrics and native Ultralytics
+    validation results for fine-tuned YOLO26n (\%).}
+    \label{tab:native_crosscheck}
+\end{table}
+
+All five metrics agreed within 0.05 percentage points
+at the reported precision. This provides additional
+verification of the shared evaluator for this checkpoint,
+without establishing equivalence for all models or settings.
+
+
+\subsection{Validation Results}
+
+All three detectors were evaluated on the same provisional
+validation split containing 166 images. Results from the
+shared evaluator are summarized in
+Table~\ref{tab:baseline_results}.
+
+\begin{table}[htbp]
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{lccc}
+        \toprule
+        \textbf{Metric} & \shortstack{\textbf{Pretrained}\\\textbf{YOLO26n}} &
+        \shortstack{\textbf{Faster}\\\textbf{R-CNN}} &
+        \shortstack{\textbf{Fine-tuned}\\\textbf{YOLO26n}} \\
+        \midrule
+        mAP@0.50 & 10.58 & \textbf{66.23} & 56.86 \\
+        mAP@0.50:0.95 & 5.66 & 43.42 & \textbf{48.15} \\
+        mAP@0.75 & 5.36 & 49.05 & \textbf{52.49} \\
+        Upright AP & 11.32 & 67.26 & \textbf{79.47} \\
+        Fallen AP & 0.00 & \textbf{19.58} & 16.83 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Three-model detection performance on the 166-image validation split. All values are percentages.}
     \label{tab:baseline_results}
 \end{table}
 
-Faster R-CNN achieved higher performance across
-all reported detection metrics. In particular,
+Faster R-CNN achieved higher performance than pretrained
+YOLO26n across all reported detection metrics. In particular,
 mAP@0.50 increased from 10.58\% for pretrained
 YOLO26n to 66.23\% for fine-tuned Faster R-CNN,
 representing an improvement of 55.65 percentage
@@ -254,7 +292,10 @@ to 43.42\%, indicating improved detection
 performance across multiple localization
 thresholds.
 
-These results highlight the potential benefit
+Fine-tuned YOLO26n achieved the highest validation
+mAP@0.50:0.95 (48.15\%), mAP@0.75 (52.49\%), and upright
+AP (79.47\%). Faster R-CNN retained the highest mAP@0.50
+and fallen AP. These results highlight the benefit
 of task-specific adaptation for scooter detection.
 However, since the two baselines differ in both
 architecture and training strategy, the observed
@@ -270,7 +311,8 @@ produce predictions for this class.
 
 In contrast, Faster R-CNN achieved an AP of
 67.26\% for upright scooters and 19.58\% for
-fallen scooters.
+fallen scooters. Fine-tuned YOLO26n achieved 79.47\%
+and 16.83\%, respectively.
 
 The substantial difference between the two
 classes suggests that fallen scooter detection
@@ -298,61 +340,66 @@ dataset.
 
 \subsection{Held-Out Test Evaluation}
 
-Both baseline models were evaluated on the reserved
-test split of Provisional v1 Rev2, consisting of
-166 images. The previously selected checkpoints
-were evaluated without additional training or
-test-set hyperparameter tuning.
+All three models were evaluated on the reserved test split
+of Provisional v1 Rev2, consisting of 166 images. The
+previously selected checkpoints were evaluated without
+additional training or test-set hyperparameter tuning.
 
 \begin{table}[htbp]
     \centering
-    \small
-    \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{lcc}
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{lccc}
         \toprule
-        \textbf{Metric} &
-        \textbf{YOLO26n} &
-        \textbf{Faster R-CNN} \\
+        \textbf{Metric} & \shortstack{\textbf{Pretrained}\\\textbf{YOLO26n}} &
+        \shortstack{\textbf{Faster}\\\textbf{R-CNN}} &
+        \shortstack{\textbf{Fine-tuned}\\\textbf{YOLO26n}} \\
         \midrule
-        mAP@0.50 & 11.12 & \textbf{62.48} \\
-        mAP@0.50:0.95 & 4.87 & \textbf{38.61} \\
-        mAP@0.75 & 3.76 & \textbf{43.40} \\
-        Upright AP & 9.73 & \textbf{59.98} \\
-        Fallen AP & 0.00 & \textbf{17.24} \\
+        mAP@0.50 & 11.12 & \textbf{62.48} & 58.23 \\
+        mAP@0.50:0.95 & 4.87 & 38.61 & \textbf{43.50} \\
+        mAP@0.75 & 3.76 & 43.40 & \textbf{50.09} \\
+        Upright AP & 9.73 & 59.98 & \textbf{72.76} \\
+        Fallen AP & 0.00 & \textbf{17.24} & 14.24 \\
         \bottomrule
     \end{tabular}
-    \caption{Baseline detection performance on the
-    held-out test split. All values are percentages.}
+    \caption{Three-model detection performance on the held-out test split. All values are percentages.}
     \label{tab:baseline_test}
 \end{table}
 
-As shown in Table~\ref{tab:baseline_test},
-Faster R-CNN outperformed the unadapted YOLO26n
-baseline across all reported metrics, achieving
-62.48\% mAP@0.50 and 38.61\% mAP@0.50:0.95.
+As shown in Table~\ref{tab:baseline_test}, fine-tuned
+YOLO26n achieved the highest mAP@0.50:0.95 (43.50\%),
+exceeding Faster R-CNN by 4.89 percentage points and
+pretrained YOLO26n by 38.63 percentage points. It also
+achieved the highest mAP@0.75 (50.09\%) and upright AP
+(72.76\%). Faster R-CNN achieved the highest mAP@0.50
+(62.48\%) and fallen AP (17.24\%).
 
-Compared with its validation performance,
-Faster R-CNN exhibited decreases of 3.75 and
-4.81 percentage points in mAP@0.50 and
-mAP@0.50:0.95, respectively.
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/final_model_comparison.png}
+    \caption{Comparison of all three models on the 166-image
+    test split of Provisional v1 Rev2 using the shared evaluator.}
+    \label{fig:final_model_comparison}
+\end{figure*}
 
-The detector maintained substantially higher
-performance on upright scooters than fallen
-scooters. This suggests that orientation-specific
-detection remains challenging, particularly for
-the underrepresented fallen scooter category.
+Compared with validation, Faster R-CNN exhibited decreases
+of 3.75 and 4.81 percentage points in mAP@0.50 and
+mAP@0.50:0.95, respectively. Fine-tuned YOLO26n increased
+by 1.37 percentage points in mAP@0.50 but decreased by
+4.65 percentage points in mAP@0.50:0.95.
 
-These findings establish reference performance
-for comparison with the fine-tuned YOLO models.
-However, differences in architecture and training
-strategy prevent attributing the improvement
-exclusively to either factor.
-
+Both trained detectors performed substantially better on
+upright scooters than fallen scooters. The fine-tuned
+YOLO26n results support task-specific adaptation, but the
+remaining orientation disparity indicates an important
+limitation. Differences in model architecture and training
+configuration prevent attributing the observed differences
+solely to architecture.
 
 \subsection{Experimental Limitations}
 
 Several limitations should be considered when
-interpreting the baseline results.
+interpreting the experimental results.
 
 \paragraph{COCO Category Mapping.}
 The pretrained YOLO26n baseline relies on
@@ -379,10 +426,12 @@ Therefore, their performance difference cannot
 establish the superiority of one architecture
 over another.
 
-A more informative architectural comparison
-requires the inclusion of fine-tuned YOLO
-models evaluated under the same dataset and
-evaluation conditions.
+Including fine-tuned YOLO26n under the same evaluation
+conditions improves the comparison, but the trained models
+still differ in training duration, optimization, and
+architecture. Their results therefore represent the
+specific tested configurations rather than a controlled
+architecture-only comparison.
 
 \paragraph{Dataset Generalization.}
 
@@ -390,6 +439,8 @@ Held-out test evaluation was conducted on
 Provisional v1 Rev2. Although the test split
 was reserved for evaluation, geographic
 separation and formal dataset release approval
-remain unconfirmed. These limitations should
-be considered when interpreting generalization
-performance.
+remain unconfirmed. The exact original dataset revision
+used to train the supplied full-data YOLO26n checkpoint
+has not been independently confirmed. These limitations
+should be considered when interpreting generalization
+performance. No claim of geographic generalization is made.
