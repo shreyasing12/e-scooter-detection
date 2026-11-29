@@ -1,0 +1,4 @@
+model,map50,map50_95,map75,upright_ap,fallen_ap
+Pretrained YOLO26n,0.1112,0.0487,0.0376,0.0973,0.0
+Faster R-CNN,0.6248,0.3861,0.434,0.5998,0.1724
+Fine-tuned YOLO26n,0.5823,0.435,0.5009,0.7276,0.1424
